@@ -1,0 +1,2 @@
+# YenyaCore
+Java Refresh Exercises
